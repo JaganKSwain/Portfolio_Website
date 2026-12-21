@@ -1,7 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { GraduationCap, Quote, Building2, BookOpen } from 'lucide-react'
+import { GraduationCap, Quote, Building2 } from 'lucide-react'
 import Image from 'next/image'
 
 export default function MentorSection() {
@@ -95,15 +95,18 @@ export default function MentorSection() {
             className="modern-card p-6 sm:p-8 flex flex-col justify-between"
           >
             <div className="flex flex-col sm:flex-row items-center sm:items-start gap-6">
-              {/* Academic Monogram Avatar */}
+              {/* Photo */}
               <div className="flex-shrink-0 relative group">
                 <div className="absolute -inset-1 rounded-2xl bg-gradient-to-br from-cyan-400/25 to-emerald-400/25 blur-md opacity-50 group-hover:opacity-75 transition-opacity" />
-                <div className="relative w-32 h-40 sm:w-36 sm:h-44 rounded-xl bg-gradient-to-br from-surface-light via-surface-container to-background border-2 border-secondary/40 shadow-xl flex flex-col items-center justify-center gap-2">
-                  <div className="w-12 h-12 rounded-full bg-secondary/10 border border-secondary/30 flex items-center justify-center">
-                    <BookOpen size={22} className="text-secondary" />
-                  </div>
-                  <span className="font-heading font-extrabold text-lg text-white tracking-wider">AP</span>
-                  <span className="text-[10px] font-mono text-slate-400 uppercase tracking-widest">IISER</span>
+                <div className="relative w-32 h-40 sm:w-36 sm:h-44 rounded-xl overflow-hidden border-2 border-secondary/40 shadow-xl">
+                  <Image
+                    src="/images/Anabik_Sir.jpg"
+                    alt="Dr. Anabik Pal"
+                    fill
+                    className="object-cover object-top"
+                    sizes="144px"
+                  />
+                  <div className="absolute bottom-0 inset-x-0 h-8 bg-gradient-to-t from-background/90 to-transparent" />
                 </div>
               </div>
 
