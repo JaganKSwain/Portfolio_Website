@@ -10,8 +10,8 @@ export const personalInfo = {
   personalEmail: 'swainjagan2005@gmail.com',
   phone: '+91 7847000609',
   location: 'Rourkela, Odisha, India',
-  resumeUrl: '/Jagan_Kumar_Swain_Resume.pdf',
-  resumeFileName: 'Jagan_Kumar_Swain_Resume.pdf',
+  resumeUrl: '/Jagan_K_Swain_Resume.pdf',
+  resumeFileName: 'Jagan_K_Swain_Resume.pdf',
   social: {
     github: 'https://github.com/JaganKSwain',
     linkedin: 'https://linkedin.com/in/jagan-kumar-swain',

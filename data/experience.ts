@@ -47,5 +47,33 @@ export const experiences: ExperienceItem[] = [
       'Worked across mechanical and electronics integration within the product design process in Geometry Assurance Engineering.'
     ],
     skills: ['8-Layer PCB Design', 'EasyEDA', 'STM32F411', '4-in-1 ESC', 'BLDC Motor Drive', 'ICM-42688-P', 'Hardware Bring-up', 'Avionics']
+  },
+  {
+    id: 'launched-global-iot',
+    role: 'Internet of Things Intern',
+    company: 'LaunchED Global',
+    location: 'Remote',
+    period: 'May 2025',
+    type: 'Internship',
+    description: 'Hands-on IoT engineering covering embedded sensors, actuators, cloud telemetry, and wireless firmware updates.',
+    bullets: [
+      'Built connected IoT prototypes integrating sensors and actuators with Arduino Cloud, Blynk, and TinkerCAD.',
+      'Implemented over-the-air (OTA) firmware updates and Wi-Fi-based IoT communication pipelines.'
+    ],
+    skills: ['Arduino Cloud', 'Blynk', 'TinkerCAD', 'OTA Updates', 'Wi-Fi IoT', 'Sensors & Actuators']
+  },
+  {
+    id: 'nist-mechatronics',
+    role: 'IoT and Mechatronics Intern',
+    company: 'NIST University',
+    location: 'Berhampur, Odisha, India',
+    period: 'Jul 2025',
+    type: 'Internship',
+    description: 'Practical hardware development program focused on Arduino-based embedded automation and cloud-integrated IoT systems.',
+    bullets: [
+      'Developed Arduino-based embedded systems integrating industrial sensors, actuators, and automation control logic.',
+      'Connected local sensor nodes to cloud-integrated IoT dashboards for real-time monitoring and control.'
+    ],
+    skills: ['Arduino', 'Mechatronics', 'Embedded Automation', 'Cloud IoT', 'Sensors']
   }
 ]

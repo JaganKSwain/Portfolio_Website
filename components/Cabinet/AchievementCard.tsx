@@ -9,7 +9,7 @@ import {
   Building2,
   Sparkles,
   Shield,
-  Layers,
+  Users,
 } from 'lucide-react'
 import { Achievement } from '@/data/achievements'
 
@@ -23,6 +23,7 @@ const iconMap = {
   Award: Award,
   Competition: Trophy,
   Certification: FileCheck,
+  Leadership: Users,
 }
 
 export default function AchievementCard({

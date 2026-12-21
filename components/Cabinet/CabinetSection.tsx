@@ -5,7 +5,7 @@ import { motion, AnimatePresence } from 'framer-motion'
 import AchievementCard from './AchievementCard'
 import { achievementsData, Achievement } from '@/data/achievements'
 
-const filterTabs = ['All', 'Grant', 'Award', 'Competition', 'Certification']
+const filterTabs = ['All', 'Grant', 'Award', 'Competition', 'Leadership', 'Certification']
 
 export default function CabinetSection() {
   const [selectedTab, setSelectedTab] = useState('All')
@@ -33,10 +33,10 @@ export default function CabinetSection() {
             <span>HONORS & CREDENTIALS</span>
           </div>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-heading font-extrabold text-white">
-            Grants, Awards & <span className="text-gradient">Certifications</span>
+            Awards, Leadership & <span className="text-gradient">Certifications</span>
           </h2>
           <p className="text-slate-400 text-sm sm:text-base max-w-2xl mx-auto leading-relaxed">
-            Competitive grants, national hackathons, coding championships, and cloud industry credentials.
+            Competitive grants, national hackathons, campus leadership roles, and cloud industry credentials.
           </p>
         </motion.div>
 

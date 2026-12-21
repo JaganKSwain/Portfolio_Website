@@ -2,7 +2,7 @@ export interface Achievement {
   id: string
   title: string
   description: string
-  type: 'Award' | 'Grant' | 'Competition' | 'Certification'
+  type: 'Award' | 'Grant' | 'Competition' | 'Certification' | 'Leadership'
   date: string
   issuer?: string
   highlight?: string
@@ -55,6 +55,26 @@ export const achievementsData: Achievement[] = [
     date: 'October 2025',
     issuer: 'Club Excel, NIST University',
     highlight: '1st Place Algorithm Contest'
+  },
+
+  // === Leadership & Extracurricular ===
+  {
+    id: 'nist-robotics-club',
+    title: 'Core Member — NIST Robotics Club (NRC)',
+    description: 'Active core member contributing to robotics prototyping, embedded hardware builds, and technical peer mentorship at NIST University.',
+    type: 'Leadership',
+    date: 'Aug 2026 – Present',
+    issuer: 'NIST University, Berhampur',
+    highlight: 'Core Member'
+  },
+  {
+    id: 'boundless-travel-iitm',
+    title: 'City Coordinator (Bhubaneswar Region) — Boundless Travel Society',
+    description: 'Coordinated regional student community initiatives, meetups, and logistics for the Bhubaneswar chapter of the IIT Madras BS society.',
+    type: 'Leadership',
+    date: 'Sep 2025 – Jul 2026',
+    issuer: 'IIT Madras BS Degree Program',
+    highlight: 'City Coordinator'
   },
 
   // === Certifications & Training ===

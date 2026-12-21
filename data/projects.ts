@@ -40,9 +40,9 @@ export const projects: Project[] = [
   },
   {
     id: 'retinal-benchmark',
-    title: 'Multi-Retinal Disease DL Framework',
-    subtitle: '15-Architecture Benchmarking & MaxViT Ensemble on RFMiD',
-    description: 'First author of multi-architecture benchmark evaluating 15 deep learning networks (CNN, ViT, Swin, MaxViT) on the RFMiD dataset (3,200 images, 45 labels). Built a 7-architecture probability-averaging ensemble achieving RIADD 0.756, mean AUC 0.933, and mAP 0.543 on hold-out testing under stratified 5-fold cross-validation.',
+    title: 'RFMiD Benchmark – Retinal Disease Classification',
+    subtitle: '15-Architecture Benchmarking & MaxViT Ensemble (IISER Berhampur)',
+    description: 'First author of multi-architecture benchmark evaluating 15 deep learning networks (CNN, attention, ViT, Swin, MaxViT, hybrid) for 45-label retinal disease classification on RFMiD (3,200 fundus images, 5-fold stratified CV). Built a 7-architecture probability-averaging ensemble reaching RIADD 0.756, mean AUC 0.933, and mAP 0.543 (+0.046 RIADD, +0.082 mAP over MaxViT-Tiny at 0.710). Ablated 4 loss functions and 3 augmentation policies: medical augmentation added 0.02–0.04 RIADD, and ImageNet pretraining lifted ViT-Small RIADD from 0.480 to 0.690.',
     technologies: ['PyTorch', 'timm', 'MaxViT', 'Vision Transformers', 'RFMiD', 'Medical Imaging'],
     category: 'AI & ML',
     metric: '0.933 AUC • 15 Architectures',
